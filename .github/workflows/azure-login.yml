@@ -29,6 +29,4 @@ jobs:
       - name: Verify Azure connection
         run: |
           az account show --output table
-          az group show \
-            --name staticwebsite211226 ^
-            --output table
+          az group show --name staticwebsite211226 --output table
